@@ -1,0 +1,36 @@
+{
+  "name": "n8n-nodes-nano-banana-muapi",
+  "version": "0.1.0",
+  "description": "Focused n8n community node source for Muapi's live Nano Banana Pro image routes",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "muapi",
+    "nano-banana",
+    "image-generation",
+    "image-editing",
+    "google-gemini"
+  ],
+  "license": "MIT",
+  "homepage": "https://muapi.ai/nano-banana-3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anil-matcha/nano-banana-3-n8n.git"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint nodes credentials utils --ext .ts"
+  },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/NanoBananaMuapiApi.credentials.js"],
+    "nodes": ["dist/nodes/NanoBanana/NanoBanana.node.js"]
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "n8n-workflow": "^1.106.0",
+    "typescript": "^5.0.0"
+  }
+}
