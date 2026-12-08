@@ -29,7 +29,7 @@ This repository contains the community-node source; it is not published to npm y
 ```bash
 git clone https://github.com/Anil-matcha/nano-banana-3-n8n.git
 cd nano-banana-3-n8n
-npm install
+npm ci
 npm run build
 ```
 
